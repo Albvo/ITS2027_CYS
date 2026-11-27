@@ -1,0 +1,16 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# File temporanei
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
